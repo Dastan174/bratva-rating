@@ -28,13 +28,18 @@ export default function App() {
   const [selectedPlayer, setSelectedPlayer] = useState(null);
   const [state, setState] = useState([]);
 
+  function resetHistory() {
+    localStorage.removeItem("history");
+    checkList();
+  }
+
   function checkList() {
     let data = JSON.parse(localStorage.getItem("history")) || [];
     setState(data);
   }
   function handleCheck() {
-    checkList();
     resetRatings();
+    checkList();
   }
   useEffect(() => {
     checkList();
@@ -122,6 +127,9 @@ export default function App() {
             </li>
           ))}
         </ol>
+        <button style={{ margin: "0 auto" }} onClick={resetHistory}>
+          Очистить историю
+        </button>
       </div>
     </>
   );
