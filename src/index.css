@@ -1,0 +1,241 @@
+@import url(https://fonts.googleapis.com/css?family=Inter:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Inter;
+  box-sizing: border-box;
+  text-decoration: none;
+  /* outline: 1px solid blue; */
+}
+body {
+}
+.container {
+  max-width: 1240px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+h1 {
+}
+h2 {
+}
+h3 {
+}
+h4 {
+}
+h5 {
+}
+
+p,
+a {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 32px;
+  transition: border-bottom 1s ease-in;
+}
+
+button {
+  padding: 7px 14px;
+  border-radius: 5px;
+  border: none;
+  transition: 0.7s;
+}
+
+button:hover {
+  transform: scale(1.02);
+}
+body {
+  font-family: sans-serif;
+  background-color: #f3f8f4;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 16px;
+  user-select: none;
+}
+
+h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: #2f855a;
+  margin-bottom: 24px;
+  font-weight: bold;
+}
+
+.players-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.player-card {
+  padding: 16px;
+  border: 2px solid #ccc;
+  border-radius: 16px;
+  background-color: #fff;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.1s, box-shadow 0.2s;
+}
+
+.player-card.selected {
+  background-color: #c6f6d5;
+  border-color: #2f855a;
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+}
+
+.player-card:hover {
+  transform: scale(1.02);
+}
+
+.player-name {
+  font-weight: bold;
+  font-size: 1.125rem;
+  color: #1a202c;
+}
+
+.player-rating {
+  font-size: 0.875rem;
+  color: #4a5568;
+  margin-top: 4px;
+}
+
+.actions-group {
+  margin-bottom: 24px;
+}
+
+.actions-group h3 {
+  font-weight: 600;
+  font-size: 1.125rem;
+  color: #276749;
+  margin-bottom: 12px;
+}
+
+.actions-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.action-button {
+  padding: 12px;
+  border-radius: 12px;
+  border: 2px solid #ccc;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: transform 0.1s, box-shadow 0.2s;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.action-button.positive {
+  background-color: #c6f6d5;
+  border-color: #2f855a;
+}
+
+.action-button.negative {
+  background-color: #fed7d7;
+  border-color: #c53030;
+}
+
+.action-button.neutral {
+  background-color: #fefcbf;
+  border-color: #d69e2e;
+}
+
+.action-button:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+}
+
+.reset-button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 1rem;
+  background-color: #feb2b2;
+  border: 2px solid #c53030;
+  color: #9b2c2c;
+  cursor: pointer;
+  transition: transform 0.1s, box-shadow 0.2s;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.reset-button:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Адаптивность */
+@media (min-width: 480px) {
+  .actions-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.list {
+  margin-top: 32px;
+  max-width: 480px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 16px;
+  background-color: #f9fafb;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow-y: auto;
+  height: 80vh;
+}
+
+.list ol {
+  counter-reset: match;
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.list li {
+  counter-increment: match;
+  padding: 12px;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+}
+
+.list li:last-child {
+  border-bottom: none;
+}
+
+.list li::before {
+  content: counter(match) ".";
+  font-weight: bold;
+  color: #2f855a;
+  margin-right: 8px;
+}
+
+.match-date {
+  font-weight: bold;
+  color: #2d3748;
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+}
+
+.match-players {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.match-players span {
+  background-color: #edf7ed;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  color: #276749;
+}
